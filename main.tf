@@ -38,3 +38,5 @@ module "lambda" {
   update_course_role_arn   = module.iam.update_course_role_arn
   delete_course_role_arn   = module.iam.delete_course_role_arn
 }
+
+
