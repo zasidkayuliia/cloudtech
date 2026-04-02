@@ -45,3 +45,14 @@ output "delete_course_invoke_arn" {
 output "delete_course_function_name" {
   value = aws_lambda_function.delete_course.function_name
 }
+
+output "lambda_function_arns" {
+  value = {
+    get_all_authors = aws_lambda_function.get_all_authors.arn
+    get_all_courses = aws_lambda_function.get_all_courses.arn
+    get_course      = aws_lambda_function.get_course.arn
+    save_course     = aws_lambda_function.save_course.arn
+    update_course   = aws_lambda_function.update_course.arn
+    delete_course   = aws_lambda_function.delete_course.arn
+  }
+}

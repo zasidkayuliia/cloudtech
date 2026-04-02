@@ -135,3 +135,5 @@ resource "aws_lambda_function" "delete_course" {
     }
   }
 }
+
+
