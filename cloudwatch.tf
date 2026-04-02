@@ -1,4 +1,3 @@
-# Отримуємо module labels для алертів
 module "alarm_labels" {
   source      = "cloudposse/label/null"
   version     = "0.25.0"
